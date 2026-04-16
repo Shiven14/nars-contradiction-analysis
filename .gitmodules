@@ -1,0 +1,6 @@
+[submodule "opennars"]
+	path = opennars
+	url = https://github.com/opennars/opennars.git
+[submodule "opennars-parent"]
+	path = opennars-parent
+	url = https://github.com/opennars/opennars-parent.git
