@@ -1,0 +1,10 @@
+# Mac
+.DS_Store
+
+# Java
+*.class
+build/
+
+# Logs
+*.log
+output.txt
